@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-06T19:01:42.831Z",
+ "lastUpdated": "2026-12-07T12:43:10.885Z",
  "sources": {
   "backfill:archive": {
    "at": "2026-10-13T13:13:21.666Z",
@@ -47,22 +47,22 @@
    "ok": true
   },
   "glavcom:today": {
-   "at": "2026-12-06T19:01:41.863Z",
-   "count": 0,
+   "at": "2026-12-07T12:43:10.064Z",
+   "count": 5,
    "ok": true
   },
   "minfin:kyiv": {
-   "at": "2026-12-06T19:01:34.702Z",
+   "at": "2026-12-07T12:43:03.140Z",
    "error": "minfin: averages table/date not found",
    "ok": false
   },
   "minfin:networks": {
-   "at": "2026-12-06T19:01:34.149Z",
+   "at": "2026-12-07T12:43:02.520Z",
    "error": "minfin: networks table/date not found",
    "ok": false
   },
   "minfin:ua": {
-   "at": "2026-12-06T19:01:33.592Z",
+   "at": "2026-12-07T12:43:01.966Z",
    "error": "minfin: averages table/date not found",
    "ok": false
   },
@@ -72,27 +72,27 @@
    "ok": true
   },
   "site:okko": {
-   "at": "2026-12-06T19:01:37.402Z",
+   "at": "2026-12-07T12:43:06.010Z",
    "count": 6,
    "ok": true
   },
   "site:socar": {
-   "at": "2026-12-06T19:01:38.396Z",
+   "at": "2026-12-07T12:43:06.605Z",
    "count": 6,
    "ok": true
   },
   "site:ukrnafta": {
-   "at": "2026-12-06T19:01:35.261Z",
-   "count": 6,
+   "at": "2026-12-07T12:43:03.711Z",
+   "count": 5,
    "ok": true
   },
   "site:upg": {
-   "at": "2026-12-06T19:01:39.976Z",
+   "at": "2026-12-07T12:43:07.549Z",
    "count": 6,
    "ok": true
   },
   "site:wog": {
-   "at": "2026-12-06T19:01:36.812Z",
+   "at": "2026-12-07T12:43:05.504Z",
    "error": "no prices parsed",
    "ok": false
   }
