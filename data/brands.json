@@ -9159,7 +9159,7 @@
     "base": "lpg",
     "name": "Газ",
     "premium": false,
-    "price": 61.9
+    "price": 60.9
    }
   ],
   "socar": [
@@ -9208,10 +9208,22 @@
     "price": 79.9
    },
    {
+    "base": "95",
+    "name": "А-95+",
+    "premium": true,
+    "price": 82.9
+   },
+   {
     "base": "diesel",
     "name": "ДП",
     "premium": false,
     "price": 92.9
+   },
+   {
+    "base": "diesel",
+    "name": "ДП+",
+    "premium": true,
+    "price": 94.9
    },
    {
     "base": "92",
@@ -9224,12 +9236,6 @@
     "name": "Газ",
     "premium": false,
     "price": 59.9
-   },
-   {
-    "base": "95",
-    "name": "А-95 преміум",
-    "premium": true,
-    "price": 82.9
    }
   ],
   "upg": [
