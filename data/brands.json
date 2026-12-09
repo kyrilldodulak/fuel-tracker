@@ -9295,7 +9295,7 @@
     "base": "diesel",
     "name": "ДП",
     "premium": false,
-    "price": 97.9
+    "price": 96.9
    },
    {
     "base": "95",
@@ -9313,7 +9313,7 @@
     "base": "lpg",
     "name": "Газ",
     "premium": false,
-    "price": 60.9
+    "price": 59.9
    }
   ],
   "socar": [
@@ -9351,7 +9351,7 @@
     "base": "lpg",
     "name": "LPG",
     "premium": false,
-    "price": 61.9
+    "price": 60.9
    }
   ],
   "ukrnafta": [
@@ -9387,9 +9387,9 @@
    },
    {
     "base": "lpg",
-    "name": "Газ",
+    "name": "Газ автомобільний",
     "premium": false,
-    "price": 59.9
+    "price": 58.9
    }
   ],
   "upg": [
@@ -9397,13 +9397,13 @@
     "base": "diesel",
     "name": "UPG Diesel",
     "premium": true,
-    "price": 95.9
+    "price": 94.9
    },
    {
     "base": "95",
     "name": "A-95",
     "premium": false,
-    "price": 80.63
+    "price": 79.76
    },
    {
     "base": "lpg",
@@ -9415,19 +9415,19 @@
     "base": "diesel",
     "name": "ДП Euro",
     "premium": false,
-    "price": 93.63
+    "price": 92.69
    },
    {
     "base": "100",
     "name": "UPG 100",
     "premium": true,
-    "price": 90.9
+    "price": 89.9
    },
    {
     "base": "95",
     "name": "UPG 95",
     "premium": true,
-    "price": 82.9
+    "price": 81.9
    }
   ]
  }
