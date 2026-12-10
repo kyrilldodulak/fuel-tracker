@@ -9487,7 +9487,7 @@
     "base": "diesel",
     "name": "NANO ДП",
     "premium": true,
-    "price": 98.9
+    "price": 97.9
    },
    {
     "base": "95",
@@ -9522,18 +9522,6 @@
     "price": 82.9
    },
    {
-    "base": "diesel",
-    "name": "ДП",
-    "premium": false,
-    "price": 92.9
-   },
-   {
-    "base": "diesel",
-    "name": "ДП+",
-    "premium": true,
-    "price": 94.9
-   },
-   {
     "base": "92",
     "name": "А-92",
     "premium": false,
@@ -9541,9 +9529,15 @@
    },
    {
     "base": "lpg",
-    "name": "Газ автомобільний",
+    "name": "Газ",
     "premium": false,
     "price": 58.9
+   },
+   {
+    "base": "diesel",
+    "name": "Дизельне паливо",
+    "premium": false,
+    "price": 91.9
    }
   ],
   "upg": [
