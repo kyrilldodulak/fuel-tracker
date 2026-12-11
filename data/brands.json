@@ -9658,22 +9658,16 @@
   ],
   "ukrnafta": [
    {
-    "base": "95",
-    "name": "А-95",
+    "base": "diesel",
+    "name": "ДП",
     "premium": false,
-    "price": 79.9
+    "price": 91.9
    },
    {
-    "base": "95",
-    "name": "А-95+",
+    "base": "diesel",
+    "name": "ДП+",
     "premium": true,
-    "price": 82.9
-   },
-   {
-    "base": "92",
-    "name": "А-92",
-    "premium": false,
-    "price": 77.9
+    "price": 93.9
    },
    {
     "base": "lpg",
@@ -9682,10 +9676,22 @@
     "price": 58.9
    },
    {
-    "base": "diesel",
-    "name": "Дизельне паливо",
+    "base": "95",
+    "name": "А-95 преміум",
+    "premium": true,
+    "price": 78.9
+   },
+   {
+    "base": "95",
+    "name": "А-95",
     "premium": false,
-    "price": 91.9
+    "price": 78.9
+   },
+   {
+    "base": "92",
+    "name": "А-92",
+    "premium": false,
+    "price": 76.9
    }
   ],
   "upg": [
@@ -9693,7 +9699,7 @@
     "base": "diesel",
     "name": "UPG Diesel",
     "premium": true,
-    "price": 94.9
+    "price": 93.9
    },
    {
     "base": "95",
@@ -9711,7 +9717,7 @@
     "base": "diesel",
     "name": "ДП Euro",
     "premium": false,
-    "price": 92.76
+    "price": 91.78
    },
    {
     "base": "100",
