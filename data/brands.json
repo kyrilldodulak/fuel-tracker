@@ -10727,31 +10727,31 @@
     "base": "95",
     "name": "А-95 преміум",
     "premium": true,
-    "price": 76.9
+    "price": 75.9
    },
    {
     "base": "95",
     "name": "А-95",
     "premium": false,
-    "price": 76.9
+    "price": 75.9
    },
    {
     "base": "92",
     "name": "А-92",
     "premium": false,
-    "price": 74.9
+    "price": 73.9
    },
    {
     "base": "diesel",
     "name": "Дизельне паливо",
     "premium": false,
-    "price": 89.9
+    "price": 88.9
    },
    {
     "base": "lpg",
     "name": "Газ автомобільний",
     "premium": false,
-    "price": 57.4
+    "price": 56.9
    }
   ],
   "upg": [
