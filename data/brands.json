@@ -12173,31 +12173,31 @@
     "base": "100",
     "name": "Pulls 100",
     "premium": true,
-    "price": 89.9
+    "price": 87.9
    },
    {
     "base": "diesel",
     "name": "Pulls Diesel",
     "premium": true,
-    "price": 97.9
+    "price": 95.9
    },
    {
     "base": "diesel",
     "name": "ДП",
     "premium": false,
-    "price": 92.9
+    "price": 90.9
    },
    {
     "base": "95",
     "name": "Pulls 95",
     "premium": true,
-    "price": 82.9
+    "price": 80.9
    },
    {
     "base": "95",
     "name": "A-95",
     "premium": false,
-    "price": 79.9
+    "price": 77.9
    },
    {
     "base": "lpg",
@@ -12293,7 +12293,7 @@
     "base": "95",
     "name": "A-95",
     "premium": false,
-    "price": 74.9
+    "price": 73.9
    },
    {
     "base": "lpg",
